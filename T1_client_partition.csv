@@ -1,0 +1,18 @@
+client,n,no_run,boundary,out,avg_words
+Afghanistan vs Zimbabwe,1197,0.528,0.117,0.033,14.282
+Australia vs England,1041,0.408,0.12,0.032,15.111
+Australia vs Pakistan,1078,0.357,0.143,0.041,17.68
+Bangladesh vs Sri Lanka,2532,0.642,0.06,0.009,14.8
+England vs India,5033,0.62,0.086,0.023,17.522
+England vs Sri Lanka,4860,0.6,0.065,0.021,14.053
+GLOBAL_TEST,9886,0.394,0.121,0.038,18.732
+IPL,2193,0.283,0.193,0.049,22.253
+India vs South Africa,2283,0.67,0.081,0.021,17.131
+India vs Sri Lanka,2744,0.634,0.085,0.015,16.727
+New Zealand vs Pakistan,1645,0.456,0.103,0.034,18.906
+PSL,942,0.332,0.143,0.059,18.929
+Pakistan vs South Africa,3258,0.575,0.097,0.02,17.072
+South Africa vs Sri Lanka,3849,0.555,0.089,0.027,17.571
+Sri Lanka vs West Indies,2167,0.732,0.052,0.016,18.055
+Sri Lanka vs Zimbabwe,1142,0.469,0.084,0.026,16.558
+West Indies vs Zimbabwe,3168,0.698,0.051,0.013,16.681
